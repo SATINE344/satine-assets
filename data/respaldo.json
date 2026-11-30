@@ -1,13 +1,22 @@
 {
- "actualizado": "2026-11-29T15:00:13.603Z",
+ "actualizado": "2026-11-30T03:00:19.307Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-11-29",
+ "google_ultimo_ok": "2026-11-30",
  "google": {
   "rating": 4.8,
   "count": 195,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
+   {
+    "autor": "Pablo Matías Tuma",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjXmJ-tRjs8FslTkVHqaNPYbS9DEm3Pug2X1SMYxHie6B0ydhXE=s128-c0x00000000-cc-rp-mo",
+    "perfil": "https://www.google.com/maps/contrib/117978683634984637428/reviews",
+    "rating": 5,
+    "texto": "Excelente atención y rapidez en la entrega , sus artículos de primera calidad. Muy conforme y listo para futuras compras!!! Gracias Satinecases🙌🏾",
+    "fecha": "2026-11-25T12:35:38.850293685Z",
+    "cuando": "en la última semana"
+   },
    {
     "autor": "Martin Cortez",
     "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVxBmNcJi1Rb-ORQWCN5axvo2uOyrhBpoSUcli4emqF0kV30XfkGQ=s128-c0x00000000-cc-rp-mo",
@@ -27,15 +36,6 @@
     "cuando": "Hace una semana"
    },
    {
-    "autor": "Carla Pachado",
-    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjUuSsSK96GNc7NcNjZJ8WUtXHM8jaOTyL0jkHSclX2hjYvE8tOE=s128-c0x00000000-cc-rp-mo",
-    "perfil": "https://www.google.com/maps/contrib/107424386486761311942/reviews",
-    "rating": 5,
-    "texto": "Muy linda la calidad de las fundas y variedad de colores, volveria a comprar. Una la regale a un amigo y esta muy contento con la funda",
-    "fecha": "2026-11-13T21:22:33.850338437Z",
-    "cuando": "Hace 2 semanas"
-   },
-   {
     "autor": "Fabián Borrás",
     "foto": "https://lh3.googleusercontent.com/a/ACg8ocLEdpvNUn98_Mwgl9-ZVwOfH4uK32DN__BeChb18VUlAm_pqQ=s128-c0x00000000-cc-rp-mo",
     "perfil": "https://www.google.com/maps/contrib/113937016286842156542/reviews",
@@ -51,16 +51,16 @@
     "rating": 5,
     "texto": "La calidad de las fundas un 10, lo único que el osean Blue que pedí en la página no llegó, llegó la verde que se ve en la foto , igual me la voy a dejar porque está linda , después Andreani se demoró mucho , una semana en traer mi compra, pero eso no corre por Satine.",
     "fecha": "2026-09-30T21:38:38.151323662Z",
-    "cuando": "Hace 1 mes"
+    "cuando": "Hace 2 meses"
    }
   ]
  },
  "ml": {
-  "ventas": 75883,
+  "ventas": 76166,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
-  "ventas_dia_30": 62,
-  "ventas_dia_7": 76
+  "ventas_dia_30": 63,
+  "ventas_dia_7": 78
  }
 }
