@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-02T15:00:16.317Z",
+ "actualizado": "2026-12-03T03:00:16.413Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-02",
+ "google_ultimo_ok": "2026-12-03",
  "google": {
   "rating": 4.8,
   "count": 198,
@@ -33,7 +33,7 @@
     "rating": 5,
     "texto": "Maravillosa la funda quedó todo perfecto y la presentación muy buena",
     "fecha": "2026-11-18T22:47:57.311024935Z",
-    "cuando": "Hace una semana"
+    "cuando": "Hace 2 semanas"
    },
    {
     "autor": "Fabián Borrás",
@@ -56,11 +56,11 @@
   ]
  },
  "ml": {
-  "ventas": 76681,
+  "ventas": 77029,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
-  "ventas_dia_30": 64,
-  "ventas_dia_7": 78
+  "ventas_dia_30": 63,
+  "ventas_dia_7": 72
  }
 }
