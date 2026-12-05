@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-05T03:00:15.381Z",
+ "actualizado": "2026-12-05T15:00:07.220Z",
  "google_estado": "ok",
  "google_ultimo_ok": "2026-12-05",
  "google": {
-  "rating": 4.9,
-  "count": 200,
+  "rating": 4.8,
+  "count": 201,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
@@ -36,13 +36,13 @@
     "cuando": "Hace 2 semanas"
    },
    {
-    "autor": "Carla Pachado",
-    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjUuSsSK96GNc7NcNjZJ8WUtXHM8jaOTyL0jkHSclX2hjYvE8tOE=s128-c0x00000000-cc-rp-mo",
-    "perfil": "https://www.google.com/maps/contrib/107424386486761311942/reviews",
+    "autor": "Gimena Cuenca",
+    "foto": "https://lh3.googleusercontent.com/a/ACg8ocJEedCpgoM6vs8BZKnXVOewfsP2mbp_-2ETqvWtqxxSXjTDmYQ=s128-c0x00000000-cc-rp-mo-ba3",
+    "perfil": "https://www.google.com/maps/contrib/104161524894642927594/reviews",
     "rating": 5,
-    "texto": "Muy linda la calidad de las fundas y variedad de colores, volveria a comprar. Una la regale a un amigo y esta muy contento con la funda",
-    "fecha": "2026-11-13T21:22:33.850338437Z",
-    "cuando": "Hace 3 semanas"
+    "texto": "Muy buenos productos. La funda de cuero es excelente. A medida que pasa el tiempo se ve cada vez mejor. El vidrio protector un 10 también. Muy práctico el sistema para colocarlo. El cable a veces no carga, no sé por qué pero no lo uso tanto y termina funcionando eventualmente.",
+    "fecha": "2026-11-16T19:50:56.269341104Z",
+    "cuando": "Hace 2 semanas"
    },
    {
     "autor": "Leonel Gonzalez",
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 77417,
+  "ventas": 77374,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
