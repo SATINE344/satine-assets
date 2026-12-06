@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-05T15:00:07.220Z",
+ "actualizado": "2026-12-06T03:00:13.417Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-05",
+ "google_ultimo_ok": "2026-12-06",
  "google": {
-  "rating": 4.8,
-  "count": 201,
+  "rating": 4.9,
+  "count": 200,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 77374,
+  "ventas": 77538,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
