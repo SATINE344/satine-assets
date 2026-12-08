@@ -1,13 +1,22 @@
 {
- "actualizado": "2026-12-07T15:00:18.417Z",
+ "actualizado": "2026-12-08T03:00:12.479Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-07",
+ "google_ultimo_ok": "2026-12-08",
  "google": {
   "rating": 4.9,
-  "count": 202,
+  "count": 205,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
+   {
+    "autor": "Santiago Ferrazzini",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjU3NE0uU23zq6x9ulNvaHwt86dtvkw4KiuES-67LiZ7DrUltek=s128-c0x00000000-cc-rp-mo",
+    "perfil": "https://www.google.com/maps/contrib/115324440161231510747/reviews",
+    "rating": 4,
+    "texto": "Llego muy rápido, parece de buena calidad y buen precio aún no probé su resistencia.",
+    "fecha": "2026-11-27T01:50:28.728339529Z",
+    "cuando": "Hace una semana"
+   },
    {
     "autor": "Pablo Matías Tuma",
     "foto": "https://lh3.googleusercontent.com/a-/ALV-UjXmJ-tRjs8FslTkVHqaNPYbS9DEm3Pug2X1SMYxHie6B0ydhXE=s128-c0x00000000-cc-rp-mo",
@@ -16,15 +25,6 @@
     "texto": "Excelente atención y rapidez en la entrega , sus artículos de primera calidad. Muy conforme y listo para futuras compras!!! Gracias Satinecases🙌🏾",
     "fecha": "2026-11-25T12:35:38.850293685Z",
     "cuando": "Hace una semana"
-   },
-   {
-    "autor": "Martin Cortez",
-    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVxBmNcJi1Rb-ORQWCN5axvo2uOyrhBpoSUcli4emqF0kV30XfkGQ=s128-c0x00000000-cc-rp-mo",
-    "perfil": "https://www.google.com/maps/contrib/117518565527557470061/reviews",
-    "rating": 5,
-    "texto": "Excelente calidad de la funda!! Al día de hoy la sigo usando. Se nota un poco el desgaste por el uso pero debe ser normal. Volvería a comprar sin dudas. Recomendados",
-    "fecha": "2026-11-19T16:22:52.573871683Z",
-    "cuando": "Hace 2 semanas"
    },
    {
     "autor": "Daniel Ochoa",
@@ -42,7 +42,7 @@
     "rating": 5,
     "texto": "Muy buenos productos. La funda de cuero es excelente. A medida que pasa el tiempo se ve cada vez mejor. El vidrio protector un 10 también. Muy práctico el sistema para colocarlo. El cable a veces no carga, no sé por qué pero no lo uso tanto y termina funcionando eventualmente.",
     "fecha": "2026-11-16T19:50:56.269341104Z",
-    "cuando": "Hace 2 semanas"
+    "cuando": "Hace 3 semanas"
    },
    {
     "autor": "Leonel Gonzalez",
@@ -56,11 +56,11 @@
   ]
  },
  "ml": {
-  "ventas": 77629,
+  "ventas": 77786,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
   "ventas_dia_30": 58,
-  "ventas_dia_7": 53
+  "ventas_dia_7": 50
  }
 }
