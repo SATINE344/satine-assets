@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-09T15:00:10.654Z",
+ "actualizado": "2026-12-10T03:00:17.876Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-09",
+ "google_ultimo_ok": "2026-12-10",
  "google": {
-  "rating": 4.9,
-  "count": 207,
+  "rating": 4.8,
+  "count": 209,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
@@ -33,7 +33,7 @@
     "rating": 5,
     "texto": "Maravillosa la funda quedó todo perfecto y la presentación muy buena",
     "fecha": "2026-11-18T22:47:57.311024935Z",
-    "cuando": "Hace 2 semanas"
+    "cuando": "Hace 3 semanas"
    },
    {
     "autor": "Gimena Cuenca",
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 77922,
+  "ventas": 78228,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
