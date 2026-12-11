@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-11T03:00:11.602Z",
+ "actualizado": "2026-12-11T15:00:09.368Z",
  "google_estado": "ok",
  "google_ultimo_ok": "2026-12-11",
  "google": {
   "rating": 4.8,
-  "count": 212,
+  "count": 213,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
@@ -27,21 +27,21 @@
     "cuando": "Hace 2 semanas"
    },
    {
+    "autor": "alejandro tubio",
+    "foto": "https://lh3.googleusercontent.com/a/ACg8ocJmOQp9yuVDSpg_d8NO1SidFRFheYKbep1WfBzJDL_qDwgZdw=s128-c0x00000000-cc-rp-mo",
+    "perfil": "https://www.google.com/maps/contrib/100809454189408481639/reviews",
+    "rating": 5,
+    "texto": "La atención de primera, la entrega aún mejor, rápida y monitoreada en todo momento. Y la cereza el producto que es excelente. Super súper recomendables. Gracias",
+    "fecha": "2026-11-24T19:01:33.140585822Z",
+    "cuando": "Hace 2 semanas"
+   },
+   {
     "autor": "Daniel Ochoa",
     "foto": "https://lh3.googleusercontent.com/a-/ALV-UjUtXpDyl6QgjrPAAgBTUlabGpXUdxV27TN448ZiwcJjiiDvGS6b=s128-c0x00000000-cc-rp-mo-ba3",
     "perfil": "https://www.google.com/maps/contrib/101032703086959052882/reviews",
     "rating": 5,
     "texto": "Maravillosa la funda quedó todo perfecto y la presentación muy buena",
     "fecha": "2026-11-18T22:47:57.311024935Z",
-    "cuando": "Hace 3 semanas"
-   },
-   {
-    "autor": "Gimena Cuenca",
-    "foto": "https://lh3.googleusercontent.com/a/ACg8ocJEedCpgoM6vs8BZKnXVOewfsP2mbp_-2ETqvWtqxxSXjTDmYQ=s128-c0x00000000-cc-rp-mo-ba3",
-    "perfil": "https://www.google.com/maps/contrib/104161524894642927594/reviews",
-    "rating": 5,
-    "texto": "Muy buenos productos. La funda de cuero es excelente. A medida que pasa el tiempo se ve cada vez mejor. El vidrio protector un 10 también. Muy práctico el sistema para colocarlo. El cable a veces no carga, no sé por qué pero no lo uso tanto y termina funcionando eventualmente.",
-    "fecha": "2026-11-16T19:50:56.269341104Z",
     "cuando": "Hace 3 semanas"
    },
    {
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 78407,
+  "ventas": 78318,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
