@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-10T15:00:09.162Z",
+ "actualizado": "2026-12-11T03:00:11.602Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-10",
+ "google_ultimo_ok": "2026-12-11",
  "google": {
   "rating": 4.8,
-  "count": 209,
+  "count": 212,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
@@ -15,7 +15,7 @@
     "rating": 4,
     "texto": "Llego muy rápido, parece de buena calidad y buen precio aún no probé su resistencia.",
     "fecha": "2026-11-27T01:50:28.728339529Z",
-    "cuando": "Hace una semana"
+    "cuando": "Hace 2 semanas"
    },
    {
     "autor": "Pablo Matías Tuma",
@@ -56,11 +56,11 @@
   ]
  },
  "ml": {
-  "ventas": 78169,
+  "ventas": 78407,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
   "ventas_dia_30": 58,
-  "ventas_dia_7": 46
+  "ventas_dia_7": 47
  }
 }
