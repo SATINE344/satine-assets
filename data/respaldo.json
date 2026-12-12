@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T03:00:12.697Z",
+ "actualizado": "2026-12-12T15:00:11.540Z",
  "google_estado": "ok",
  "google_ultimo_ok": "2026-12-12",
  "google": {
@@ -15,15 +15,6 @@
     "rating": 4,
     "texto": "Llego muy rápido, parece de buena calidad y buen precio aún no probé su resistencia.",
     "fecha": "2026-11-27T01:50:28.728339529Z",
-    "cuando": "Hace 2 semanas"
-   },
-   {
-    "autor": "Pablo Matías Tuma",
-    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjXmJ-tRjs8FslTkVHqaNPYbS9DEm3Pug2X1SMYxHie6B0ydhXE=s128-c0x00000000-cc-rp-mo",
-    "perfil": "https://www.google.com/maps/contrib/117978683634984637428/reviews",
-    "rating": 5,
-    "texto": "Excelente atención y rapidez en la entrega , sus artículos de primera calidad. Muy conforme y listo para futuras compras!!! Gracias Satinecases🙌🏾",
-    "fecha": "2026-11-25T12:35:38.850293685Z",
     "cuando": "Hace 2 semanas"
    },
    {
@@ -45,6 +36,15 @@
     "cuando": "Hace 3 semanas"
    },
    {
+    "autor": "marie La mejor",
+    "foto": "https://lh3.googleusercontent.com/a/ACg8ocIVnnCzzB_Sjg322jSmoXHUmmwgYXnSooxy3xH4W42my6tyxQ=s128-c0x00000000-cc-rp-mo",
+    "perfil": "https://www.google.com/maps/contrib/106775795236219544561/reviews",
+    "rating": 5,
+    "texto": "Es impresionante la amé. !!!\nExcelente calidad 🫶🏻",
+    "fecha": "2026-10-26T23:23:32.070082381Z",
+    "cuando": "Hace 1 mes"
+   },
+   {
     "autor": "Leonel Gonzalez",
     "foto": "https://lh3.googleusercontent.com/a-/ALV-UjXFzAm05RoC5cJaGatlXQ7UoNGIconwQVsJw6G7XWV8By7PXxyX=s128-c0x00000000-cc-rp-mo",
     "perfil": "https://www.google.com/maps/contrib/114868970455463947630/reviews",
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 78502,
+  "ventas": 78416,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
