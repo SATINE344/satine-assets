@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T03:00:17.365Z",
+ "actualizado": "2026-12-13T15:00:07.015Z",
  "google_estado": "ok",
  "google_ultimo_ok": "2026-12-13",
  "google": {
@@ -18,13 +18,13 @@
     "cuando": "Hace 2 semanas"
    },
    {
-    "autor": "alejandro tubio",
-    "foto": "https://lh3.googleusercontent.com/a/ACg8ocJmOQp9yuVDSpg_d8NO1SidFRFheYKbep1WfBzJDL_qDwgZdw=s128-c0x00000000-cc-rp-mo",
-    "perfil": "https://www.google.com/maps/contrib/100809454189408481639/reviews",
+    "autor": "Martin Cortez",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVxBmNcJi1Rb-ORQWCN5axvo2uOyrhBpoSUcli4emqF0kV30XfkGQ=s128-c0x00000000-cc-rp-mo",
+    "perfil": "https://www.google.com/maps/contrib/117518565527557470061/reviews",
     "rating": 5,
-    "texto": "La atención de primera, la entrega aún mejor, rápida y monitoreada en todo momento. Y la cereza el producto que es excelente. Super súper recomendables. Gracias",
-    "fecha": "2026-11-24T19:01:33.140585822Z",
-    "cuando": "Hace 2 semanas"
+    "texto": "Excelente calidad de la funda!! Al día de hoy la sigo usando. Se nota un poco el desgaste por el uso pero debe ser normal. Volvería a comprar sin dudas. Recomendados",
+    "fecha": "2026-11-19T16:22:52.573871683Z",
+    "cuando": "Hace 3 semanas"
    },
    {
     "autor": "Daniel Ochoa",
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 78646,
+  "ventas": 78560,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
