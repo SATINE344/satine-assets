@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T03:00:12.252Z",
+ "actualizado": "2026-12-14T15:00:18.141Z",
  "google_estado": "ok",
  "google_ultimo_ok": "2026-12-14",
  "google": {
@@ -8,15 +8,6 @@
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
-   {
-    "autor": "Santiago Ferrazzini",
-    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjU3NE0uU23zq6x9ulNvaHwt86dtvkw4KiuES-67LiZ7DrUltek=s128-c0x00000000-cc-rp-mo",
-    "perfil": "https://www.google.com/maps/contrib/115324440161231510747/reviews",
-    "rating": 4,
-    "texto": "Llego muy rápido, parece de buena calidad y buen precio aún no probé su resistencia.",
-    "fecha": "2026-11-27T01:50:28.728339529Z",
-    "cuando": "Hace 2 semanas"
-   },
    {
     "autor": "Martin Cortez",
     "foto": "https://lh3.googleusercontent.com/a-/ALV-UjVxBmNcJi1Rb-ORQWCN5axvo2uOyrhBpoSUcli4emqF0kV30XfkGQ=s128-c0x00000000-cc-rp-mo",
@@ -34,6 +25,15 @@
     "texto": "Maravillosa la funda quedó todo perfecto y la presentación muy buena",
     "fecha": "2026-11-18T22:47:57.311024935Z",
     "cuando": "Hace 3 semanas"
+   },
+   {
+    "autor": "Nico Pucherta",
+    "foto": "https://lh3.googleusercontent.com/a-/ALV-UjWNhNmJ7kfj3-nDHzrWqaX23MhkWGipmn7s3rUNg0t6_wHnVmCp=s128-c0x00000000-cc-rp-mo",
+    "perfil": "https://www.google.com/maps/contrib/110813303948828844634/reviews",
+    "rating": 5,
+    "texto": "Hoy llegó mi funda! Espectacular, la calidad es mejor de lo que imaginaba. Un 10!",
+    "fecha": "2026-11-06T20:47:16.669989377Z",
+    "cuando": "Hace 1 mes"
    },
    {
     "autor": "marie La mejor",
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 78856,
+  "ventas": 78872,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
