@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T03:00:12.538Z",
+ "actualizado": "2026-12-18T15:00:11.298Z",
  "google_estado": "ok",
  "google_ultimo_ok": "2026-12-18",
  "google": {
@@ -56,7 +56,7 @@
   ]
  },
  "ml": {
-  "ventas": 79635,
+  "ventas": 79551,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
