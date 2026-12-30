@@ -1,10 +1,10 @@
 {
- "actualizado": "2026-12-29T15:00:14.940Z",
+ "actualizado": "2026-12-30T03:00:09.357Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-29",
+ "google_ultimo_ok": "2026-12-30",
  "google": {
   "rating": 4.8,
-  "count": 237,
+  "count": 241,
   "url": "https://maps.google.com/?cid=13348124733494463638&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
   "place_id": "ChIJvx9d6gozo5URlgyLRbkQPrk",
   "resenas": [
@@ -51,16 +51,16 @@
     "rating": 5,
     "texto": "La calidad de las fundas un 10, lo único que el osean Blue que pedí en la página no llegó, llegó la verde que se ve en la foto , igual me la voy a dejar porque está linda , después Andreani se demoró mucho , una semana en traer mi compra, pero eso no corre por Satine.",
     "fecha": "2026-09-30T21:38:38.151323662Z",
-    "cuando": "Hace 2 meses"
+    "cuando": "Hace 3 meses"
    }
   ]
  },
  "ml": {
-  "ventas": 81216,
+  "ventas": 81443,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
   "ventas_dia_30": 53,
-  "ventas_dia_7": 50
+  "ventas_dia_7": 47
  }
 }
