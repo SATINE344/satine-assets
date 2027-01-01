@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-31T15:00:08.028Z",
+ "actualizado": "2027-01-01T03:00:07.749Z",
  "google_estado": "ok",
- "google_ultimo_ok": "2026-12-31",
+ "google_ultimo_ok": "2027-01-01",
  "google": {
   "rating": 4.8,
   "count": 245,
@@ -56,11 +56,11 @@
   ]
  },
  "ml": {
-  "ventas": 81424,
+  "ventas": 81523,
   "nivel": "platinum",
   "level_id": "5_green",
   "desde": 2011,
-  "ventas_dia_30": 52,
+  "ventas_dia_30": 50,
   "ventas_dia_7": 43
  }
 }
